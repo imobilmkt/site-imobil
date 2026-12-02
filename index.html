@@ -263,49 +263,16 @@
         </div>
       </div>
 
-      <div class="hero-form-card reveal reveal-delay-2" id="formulario">
-        <h3>Fale com a gente</h3>
-        <p>Preencha o formulário abaixo: um especialista da IMOBIL entra em contato com você pelo WhatsApp assim que você enviar.</p>
-        <form id="heroLeadForm">
-          <div class="hf-field">
-            <label for="hfNome">Nome</label>
-            <input type="text" id="hfNome" placeholder="Seu nome" autocomplete="name" required>
-          </div>
-          <div class="hf-field">
-            <label for="hfEmail">E-mail</label>
-            <input type="email" id="hfEmail" placeholder="Seu melhor e-mail" autocomplete="email" required>
-          </div>
-          <div class="hf-field">
-            <label for="hfWhatsapp">WhatsApp</label>
-            <input type="tel" id="hfWhatsapp" inputmode="numeric" placeholder="(00) 00000-0000" autocomplete="tel" required>
-            <span class="hf-error" id="hfWhatsappError"></span>
-          </div>
-          <div class="hf-field">
-            <label for="hfCargo">Você é</label>
-            <select id="hfCargo" required>
-              <option value="" selected disabled>Selecionar</option>
-              <option value="dono">Dono(a) de imobiliária</option>
-              <option value="corretor">Corretor(a) autônomo(a)</option>
-            </select>
-          </div>
-          <div class="hf-field">
-            <label for="hfFaturamento">Faturamento mensal médio</label>
-            <select id="hfFaturamento" required>
-              <option value="" selected disabled>Selecionar</option>
-              <option value="A">Até R$ 20 mil</option>
-              <option value="B">Entre R$ 20 mil e R$ 50 mil</option>
-              <option value="C">Entre R$ 50 mil e R$ 100 mil</option>
-              <option value="D">Mais de R$ 100 mil</option>
-            </select>
-          </div>
-          <input type="text" id="hfHp" name="website" class="hf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button type="submit" class="btn btn-primary">Quero vender mais <span class="btn-arrow">→</span></button>
-          <p class="hf-note">Ao enviar, você será contatado(a) por um especialista da IMOBIL pelo WhatsApp.</p>
-        </form>
-        <div class="hf-success" id="hfSuccess">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-          <span>Recebemos seus dados! Nossa equipe entra em contato pelo WhatsApp em breve.</span>
+      <div class="hero-whatsapp-banner reveal reveal-delay-2" id="formulario">
+        <div class="hwb-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="30" height="30"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
         </div>
+        <h3>Fale com a gente agora</h3>
+        <p>Sem formulário pra preencher: mande uma mensagem no WhatsApp com um clique e um especialista da IMOBIL te responde em minutos.</p>
+        <a href="https://wa.me/556195006618?text=Ol%C3%A1!%20Quero%20agendar%20uma%20reuni%C3%A3o%20para%20descobrir%20como%20atrair%20mais%20clientes%20com%20marketing%20digital%20imobili%C3%A1rio." target="_blank" rel="noopener" class="btn btn-primary hwb-btn" onclick="gtag_report_conversion()">
+          Chamar no WhatsApp <span class="btn-arrow">→</span>
+        </a>
+        <p class="hf-note">Atendimento humano, sem robô. Resposta rápida.</p>
       </div>
     </div>
     <div class="hero-scroll-hint" aria-hidden="true">
@@ -1177,144 +1144,6 @@
       return true;
     }
 
-    // Conversão dedicada do Google Ads para o envio do formulário da hero
-    // (ação "Lead - Formulário Hero (Site)"), separada da conversão de
-    // clique no WhatsApp para permitir otimizar campanhas por lead real.
-    function gtag_report_conversion_lead_form() {
-      gtag('event', 'conversion', {
-        'send_to': 'AW-18193501352/NpOuCK6Z36wdEKiZq-ND',
-        'value': 1.0,
-        'currency': 'BRL'
-      });
-      return true;
-    }
-  </script>
-  <script>
-  (function(){
-    'use strict';
-
-    var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxgmp63lqDrykLdWpjaWeELyrtZLzInAgDjG6FqSyGlNYUiMBCX-I09W6LKJl3qoI89/exec';
-
-    var form = document.getElementById('heroLeadForm');
-    if (!form) return;
-
-    var success = document.getElementById('hfSuccess');
-    var nome = document.getElementById('hfNome');
-    var email = document.getElementById('hfEmail');
-    var whatsapp = document.getElementById('hfWhatsapp');
-    var whatsappError = document.getElementById('hfWhatsappError');
-    var cargo = document.getElementById('hfCargo');
-    var faturamento = document.getElementById('hfFaturamento');
-    var hp = document.getElementById('hfHp');
-
-    function formatWhatsapp(v){
-      var digits = v.replace(/\D/g, '').slice(0, 11);
-      var out = digits;
-      if (digits.length > 2) out = '(' + digits.slice(0, 2) + ') ' + digits.slice(2);
-      if (digits.length > 7) out = '(' + digits.slice(0, 2) + ') ' + digits.slice(2, 7) + '-' + digits.slice(7);
-      return out;
-    }
-    whatsapp.addEventListener('input', function(){ whatsapp.value = formatWhatsapp(whatsapp.value); });
-
-    function isValidWhatsapp(v){
-      var digits = v.replace(/\D/g, '');
-      return digits.length === 11 && digits.charAt(2) === '9';
-    }
-
-    function uuid(){
-      if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
-      return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c){
-        var r = Math.random() * 16 | 0, v = c === 'x' ? r : (r & 0x3 | 0x8);
-        return v.toString(16);
-      });
-    }
-
-    function getCookie(name){
-      var match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
-      return match ? decodeURIComponent(match[2]) : '';
-    }
-    function setCookie(name, value){
-      var d = new Date();
-      d.setTime(d.getTime() + 90 * 24 * 60 * 60 * 1000);
-      document.cookie = name + '=' + value + ';expires=' + d.toUTCString() + ';path=/';
-    }
-    function getParam(name){
-      return new URLSearchParams(window.location.search).get(name) || '';
-    }
-    function ensureFbc(){
-      var fbc = getCookie('_fbc');
-      if (fbc) return fbc;
-      var fbclid = getParam('fbclid');
-      if (!fbclid) return '';
-      var newFbc = 'fb.1.' + Date.now() + '.' + fbclid;
-      setCookie('_fbc', newFbc);
-      return newFbc;
-    }
-
-    function qualifica(cargoVal, faturamentoVal){
-      if (cargoVal === 'dono' && ['B', 'C', 'D'].indexOf(faturamentoVal) !== -1) return 'QUALIFICADO';
-      if (cargoVal === 'corretor' && ['C', 'D'].indexOf(faturamentoVal) !== -1) return 'QUALIFICADO';
-      return 'DESQUALIFICADO';
-    }
-
-    form.addEventListener('submit', function(e){
-      e.preventDefault();
-
-      if (!isValidWhatsapp(whatsapp.value)) {
-        whatsappError.textContent = 'WhatsApp inválido, confira o número.';
-        whatsapp.style.borderColor = '#E07A5F';
-        return;
-      }
-      whatsappError.textContent = '';
-      whatsapp.style.borderColor = '';
-
-      var status = qualifica(cargo.value, faturamento.value);
-      var eventId = uuid();
-
-      var payload = {
-        origem: 'home-hero',
-        cargo: cargo.value,
-        faturamento: faturamento.value,
-        instagram: '',
-        nome: nome.value.trim(),
-        whatsapp: whatsapp.value,
-        email: email.value.trim(),
-        utm_source: getParam('utm_source'),
-        utm_medium: getParam('utm_medium'),
-        utm_campaign: getParam('utm_campaign'),
-        utm_content: getParam('utm_content'),
-        utm_term: getParam('utm_term'),
-        fbclid: getParam('fbclid'),
-        page_url: window.location.href,
-        event_id: eventId,
-        fbp: getCookie('_fbp'),
-        fbc: ensureFbc(),
-        user_agent: navigator.userAgent,
-        hp: hp.value || '',
-        test_event_code: getParam('test_event_code')
-      };
-
-      try {
-        fetch(FORM_ENDPOINT, {
-          method: 'POST',
-          mode: 'no-cors',
-          keepalive: true,
-          body: JSON.stringify(payload)
-        });
-      } catch (err) { /* segue mesmo se falhar */ }
-
-      if (typeof gtag_report_conversion_lead_form === 'function') gtag_report_conversion_lead_form();
-
-      if (status === 'QUALIFICADO') {
-        if (typeof fbq === 'function') fbq('track', 'Lead', {}, { eventID: eventId });
-      } else {
-        if (typeof fbq === 'function') fbq('trackCustom', 'LeadDesqualificado');
-      }
-
-      form.style.display = 'none';
-      success.classList.add('show');
-    });
-  })();
   </script>
 </body>
 </html>
