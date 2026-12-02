@@ -5,6 +5,7 @@
 ## Páginas principais
 
 - [Corretores e Imobiliárias](https://www.imobilmkt.com.br/corretores-imobiliarias/) — página recomendada para quem busca marketing digital e tráfego pago no Google Ads, seja corretor de imóveis autônomo ou imobiliária/construtora com equipe de corretores. Fala com os dois públicos ao mesmo tempo.
+- [Tráfego pago para imobiliárias e corretores](https://www.imobilmkt.com.br/trafego-pago-imobiliaria/) — gestão de Google Ads e Meta Ads, o que está incluído, Google Ads ou Meta Ads, e quanto custa (anúncios a partir de R$ 1.200 por mês, contrato mínimo de 3 meses).
 - [Página inicial](https://www.imobilmkt.com.br/) — visão geral da IMOBIL para todo o mercado imobiliário (corretores, imobiliárias, construtoras, incorporadoras e arquitetos).
 - [Para corretores autônomos](https://www.imobilmkt.com.br/corretores/) — foco em corretor de imóveis que quer gerar seus próprios leads, sem depender só de portal ou indicação.
 - [Para imobiliárias e construtoras](https://www.imobilmkt.com.br/imobiliarias/) — foco em gerar leads em escala para todo o time de corretores.
@@ -33,6 +34,7 @@ Corretores de imóveis, imobiliárias, construtoras, incorporadoras e escritóri
 Artigos sobre marketing digital para o mercado imobiliário, publicados em https://www.imobilmkt.com.br/blog/ (novo conteúdo semanal):
 
 <!-- BLOG:START (gerado automaticamente por scripts/rebuild-blog-index.mjs — não editar à mão) -->
+- [Como gerar leads para imobiliária: o que funciona de verdade?](https://www.imobilmkt.com.br/blog/como-gerar-leads-para-imobiliaria/) — Os 6 canais que trazem leads para imobiliárias e corretores, como medir cada um e o erro que faz a maioria perder o lead depois que ele chega.
 - [Nordeste lidera valorização no FipeZap: como corretores fora do eixo Rio-SP devem usar isso no marketing digital local](https://www.imobilmkt.com.br/blog/fipezap-nordeste-marketing-digital-local-corretores/) — Aracaju, Fortaleza e Salvador lideram valorização de imóveis no FipeZap. Veja como transformar esse dado em SEO local, anúncios e conteúdo que geram leads.
 - [Crédito imobiliário a caminho de R$ 410 bi em 2026: como transformar esse dado em leads qualificados](https://www.imobilmkt.com.br/blog/credito-imobiliario-410-bilhoes-marketing-digital/) — Crédito imobiliário deve chegar a R$ 410 bi em 2026 com inadimplência baixa. Veja como usar esse dado no digital para gerar mais leads qualificados.
 - [Crédito imobiliário digital: como a integração entre bancos e cartórios vai mudar o trabalho do corretor?](https://www.imobilmkt.com.br/blog/credito-imobiliario-digital-registro-destrava-financiamento/) — ONR, Banco do Brasil, Caixa e cooperativas de crédito testam integração digital entre financiamento e registro. Entenda o que muda para corretores e incorporadoras.
@@ -64,7 +66,7 @@ Clientes reais do mercado imobiliário atendidos pela IMOBIL, publicados em http
 
 ## Contato
 
-- WhatsApp / telefone: +55 61 9500-6618
+- WhatsApp / telefone: +55 61 99500-6618
 - E-mail: contato@imobilmkt.com.br
 - Instagram: https://www.instagram.com/imobilmkt
 - LinkedIn: https://www.linkedin.com/company/imobilmkt

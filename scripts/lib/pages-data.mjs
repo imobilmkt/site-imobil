@@ -9,7 +9,7 @@ export const pages = [
     canonical: 'https://www.imobilmkt.com.br/',
     navLabel: 'Página inicial',
 
-    title: 'Marketing para Corretores de Imóveis, Imobiliárias e Construtoras | IMOBIL',
+    title: 'IMOBIL | Agência de Marketing Imobiliário para Imobiliárias e Corretores',
     metaDescription: 'Agência especializada em marketing digital para corretores de imóveis, imobiliárias e construtoras que querem vender mais, em todo o Brasil.',
     ogTitle: 'Marketing para Corretores de Imóveis, Imobiliárias e Construtoras | IMOBIL',
     ogDescription: 'Marketing digital especializado em corretores, imobiliárias e construtoras que querem vender mais.',
