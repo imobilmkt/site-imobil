@@ -1735,6 +1735,14 @@ img { max-width: 100%; display: block; }
   color: rgba(221,192,149,0.5) !important;
 }
 
+.footer-legal-link a {
+  color: rgba(255,255,255,0.35) !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+.footer-legal-link a:hover { color: var(--white) !important; }
+
 /* ═══════════════════════════════════════════════════════════════════
    WHATSAPP FLOAT
 ═══════════════════════════════════════════════════════════════════ */
@@ -2047,6 +2055,13 @@ img { max-width: 100%; display: block; }
   background: var(--white-dim);
 }
 
+.article-meta a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+.article-meta a:hover { color: var(--white); }
+
 .article-cover {
   margin-top: 40px;
   height: 420px;
@@ -2111,6 +2126,40 @@ img { max-width: 100%; display: block; }
   color: var(--dark);
   text-decoration: none;
 }
+
+.article-table-wrap {
+  overflow-x: auto;
+  margin: 0 0 28px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+}
+
+.article-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.article-table th,
+.article-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.article-table th {
+  color: var(--white);
+  font-weight: 700;
+  background: rgba(255,255,255,0.04);
+  white-space: nowrap;
+}
+
+.article-table td {
+  color: var(--white-dim);
+  font-weight: 300;
+}
+
+.article-table tr:last-child td { border-bottom: none; }
 
 .article-sources li { padding-left: 26px; }
 .article-sources li::before { top: 9px; }

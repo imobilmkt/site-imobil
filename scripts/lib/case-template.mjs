@@ -1,8 +1,8 @@
 // Renderiza as páginas de case (/cases/) reaproveitando o mesmo chrome
 // (head, nav, footer, cursor, whatsapp) dos posts do blog, definido em
-// post-template.mjs. Nenhum número de investimento, CPL ou resultado
-// financeiro aparece aqui — são dados confidenciais por contrato com cada
-// cliente (ver scripts/lib/cases-data.mjs).
+// post-template.mjs. O resultado mensurável de cada cliente (quando
+// disponível e autorizado) vem do campo `result` em
+// scripts/lib/cases-data.mjs.
 
 import {
   escapeHtml,
@@ -87,7 +87,7 @@ export function renderCaseHtml(c) {
         '@type': 'CreativeWork',
         '@id': `${canonicalUrl}#case`,
         name: title,
-        description: metaDescription,
+        description: c.result ? `${metaDescription} Resultado: ${c.result}` : metaDescription,
         url: canonicalUrl,
         inLanguage: 'pt-BR',
         about: { '@id': `${canonicalUrl}#client` },
@@ -161,7 +161,12 @@ ${headBlock({ title, description: metaDescription, canonicalUrl, ogImage: logoUr
       <p>Para ${escapeHtml(c.name)}, a IMOBIL aplicou o Método IMB, o mesmo processo usado em todos os clientes do setor imobiliário, com foco em ${escapeHtml(focusLabel(c.focus).toLowerCase())}:</p>
       <ol class="case-steps">${stepsHtml}
       </ol>
-
+${c.result ? `
+      <div class="article-inline-cta reveal">
+        <span class="aic-eyebrow">Resultado</span>
+        <p>${escapeHtml(c.result)}</p>
+      </div>
+` : ''}
       <div class="article-cta-box reveal">
         <p>Quer aplicar o Método IMB no marketing digital do seu negócio?</p>
         <a href="${WHATSAPP_HREF}" target="_blank" rel="noopener" class="btn btn-primary" onclick="gtag_report_conversion()">

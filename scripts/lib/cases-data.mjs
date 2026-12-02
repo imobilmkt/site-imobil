@@ -1,7 +1,9 @@
 // Fonte única de verdade para os cases de clientes em /cases/.
 // Todo dado aqui é real e verificável (perfil público no Instagram do
-// cliente) — nenhum número de investimento, CPL ou resultado financeiro é
-// citado, pois esses dados são confidenciais por contrato com cada cliente.
+// cliente). O campo opcional `result` traz um resultado mensurável
+// (leads, vendas, obras captadas e, quando o cliente autorizou
+// explicitamente, o valor investido) — só é incluído depois de
+// confirmação de que aquele dado específico pode ser publicado.
 // Editar aqui e rodar `node scripts/build-cases.mjs`.
 
 export const cases = [
@@ -13,6 +15,7 @@ export const cases = [
     instagramHandle: 'fbcorretor',
     focus: 'leads',
     about: 'Corretor autônomo especialista em imóveis novos e usados, com foco em financiamento imobiliário em Brasília e Goiás.',
+    result: 'Especialista em imóveis financiados pelo Minha Casa, Minha Vida (MCMV). Com um investimento de R$ 1.000 em tráfego pago, vendeu 3 casas no Distrito Federal em um mês, com leads gerados pelas campanhas.',
     logo: { file: 'Logo Fabio Oliveira.PNG', alt: 'Fabio Oliveira', width: 200, height: 166, extraClass: '' },
   },
   {
@@ -33,6 +36,7 @@ export const cases = [
     instagramHandle: 'sejaconstrutora',
     focus: 'leads',
     about: 'Construtora e incorporadora de Brasília, com atuação em construção residencial, comercial e reformas de alto padrão.',
+    result: 'Via Google Ads, a IMOBIL ajudou a captar 3 obras de grande porte: 2 comerciais e 1 residencial, incluindo uma academia e uma mansão no Lago Sul.',
     logo: { file: 'Logo seja.png', alt: 'Seja Construtora', width: 200, height: 62, extraClass: 'confia-photo--light' },
   },
   {
@@ -43,6 +47,7 @@ export const cases = [
     instagramHandle: 'lleosouzaimobiliaria',
     focus: 'leads',
     about: 'Imobiliária com mais de 11 anos de atuação no mercado do DF e Goiás, especializada em realização de sonhos imobiliários.',
+    result: 'Imobiliária de referência no Distrito Federal em imóveis financiados pelo Minha Casa, Minha Vida (MCMV). Com um investimento de R$ 4.000 por mês em tráfego pago, o retorno médio é de 12 casas vendidas por mês.',
     logo: { file: 'Leo Souza Imobiliária.png', alt: 'Leo Souza Imobiliária', width: 200, height: 97, extraClass: 'confia-photo--rounded' },
   },
   {
@@ -53,6 +58,7 @@ export const cases = [
     instagramHandle: 'studioacmatos',
     focus: 'marca',
     about: 'Escritório de arquitetura e interiores de Brasília, com projetos residenciais e comerciais de autoria própria.',
+    result: 'Crescimento notável de seguidores em apenas 1 mês, com uma estratégia de marca de longo prazo focada em construir autoridade.',
     logo: { file: 'studio ac matos.jpg', alt: 'AC Matos Studio', width: 200, height: 200, extraClass: 'confia-photo--rounded' },
   },
   {
@@ -63,6 +69,7 @@ export const cases = [
     instagramHandle: 'modulazzi',
     focus: 'leads',
     about: 'Construtora especializada em construções pré-moldadas em Brasília, com entrega em até 45 dias e projetos personalizados.',
+    result: 'Com um investimento de cerca de R$ 5.000 por mês em tráfego pago, o retorno médio é de 800 leads por mês.',
     logo: { file: 'logo modulazzi.webp', alt: 'Modulazzi', width: 152, height: 200, extraClass: '' },
   },
   {
@@ -73,6 +80,7 @@ export const cases = [
     instagramHandle: 'arthionreformas',
     focus: 'leads',
     about: 'Construtora especializada em execução de obras e projetos de arquitetura residenciais, comerciais e para clínicas e óticas.',
+    result: 'Anúncios focados em reformas de alto padrão no Plano Piloto de Brasília, com estratégia via Meta Ads — a plataforma que trouxe o melhor resultado para esse cliente.',
     logo: { file: '[Arthion] logo RGB-52.png', alt: 'Arthion Arte e Formas', width: 200, height: 93, extraClass: '' },
   },
   {
@@ -83,6 +91,7 @@ export const cases = [
     instagramHandle: 'ramalhofelipe1',
     focus: 'leads',
     about: 'Corretor de imóveis de alto padrão em Maringá (PR), com formação em Economia (UEM) e MBA (FGV).',
+    result: 'Foco em imóveis para investimento em Maringá (PR). A presença digital otimizada aumentou significativamente a carteira de clientes interessados em investir no mercado imobiliário da cidade.',
     logo: { file: 'logo felipe ramalho.svg', alt: 'Felipe Ramalho Corretor', width: 200, height: 200, extraClass: 'confia-photo--light' },
   },
   {
@@ -93,6 +102,7 @@ export const cases = [
     instagramHandle: 'kubiimoveis',
     focus: 'leads',
     about: 'Imobiliária de Brasília com atuação em compra, venda e locação, com abordagem de estratégia patrimonial para o cliente.',
+    result: 'Imóveis de alto padrão no Lago Sul, com investimento focado em construção de marca.',
     logo: { file: 'logo kubi imoveis.png', alt: 'Kubi Imóveis', width: 200, height: 60, extraClass: '' },
   },
   {
@@ -103,6 +113,7 @@ export const cases = [
     instagramHandle: 'grupoalvesimoveis',
     focus: 'leads',
     about: 'Imobiliária especializada em imóveis de médio e alto padrão na Zona Sul do Recife e litoral de Pernambuco.',
+    result: 'Recebeu 130 leads interessados nos imóveis em 1 mês de trabalho.',
     logo: { file: 'logo grupo alves imoveis.jpeg', alt: 'Grupo Alves Imóveis', width: 200, height: 193, extraClass: 'confia-photo--rounded' },
   },
 ];

@@ -232,6 +232,7 @@ export function footerBlock() {
       <div class="footer-bottom">
         <p>© 2025 IMOBIL Marketing Imobiliário. Todos os direitos reservados.</p>
         <p class="footer-tagline-bottom">Marketing que move o mercado imobiliário.</p>
+        <p class="footer-legal-link"><a href="/privacidade/">Política de Privacidade</a></p>
       </div>
     </div>
   </footer>
@@ -283,6 +284,14 @@ export function renderPostHtml(p) {
         logo: 'https://www.imobilmkt.com.br/img/logo-imobil-vertical.png',
       },
       {
+        '@type': 'Person',
+        '@id': 'https://www.imobilmkt.com.br/#founder-joao-vitor-andrade',
+        name: 'João Vítor Andrade',
+        jobTitle: 'Fundador',
+        worksFor: { '@id': 'https://www.imobilmkt.com.br/#organization' },
+        sameAs: ['https://www.linkedin.com/in/jo%C3%A3o-v%C3%ADtor-andrade-786751292/'],
+      },
+      {
         '@type': 'BlogPosting',
         '@id': `${canonicalUrl}#article`,
         headline: p.title,
@@ -292,10 +301,14 @@ export function renderPostHtml(p) {
         dateModified: p.datePublished,
         inLanguage: 'pt-BR',
         articleSection: p.tag,
-        author: { '@id': 'https://www.imobilmkt.com.br/#organization' },
+        author: { '@id': 'https://www.imobilmkt.com.br/#founder-joao-vitor-andrade' },
         publisher: { '@id': 'https://www.imobilmkt.com.br/#organization' },
         mainEntityOfPage: canonicalUrl,
         citation: p.sources.map(s => ({ '@type': 'WebPage', name: s.title, url: s.url })),
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['.article-title', '.article-body p:first-of-type'],
+        },
       },
       {
         '@type': 'BreadcrumbList',
@@ -352,7 +365,7 @@ ${headBlock({ title: p.title, description: p.metaDescription, canonicalUrl, ogIm
       <span class="post-tag">${escapeHtml(p.tag)}</span>
       <h1 class="article-title" style="margin-top:20px;">${escapeHtml(p.title)}</h1>
       <div class="article-meta">
-        <span>IMOBIL Marketing Imobiliário</span>
+        <span>Por <a href="https://www.linkedin.com/in/jo%C3%A3o-v%C3%ADtor-andrade-786751292/" target="_blank" rel="noopener">João Vítor Andrade</a>, fundador da IMOBIL</span>
         <span class="am-dot"></span>
         <span>${dateLabel}</span>
         <span class="am-dot"></span>
