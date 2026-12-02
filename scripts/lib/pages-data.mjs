@@ -19,7 +19,7 @@ export const pages = [
     heroEyebrow: 'Marketing digital para todo o mercado imobiliário',
     heroH1: `O marketing que<br>
         move todo o <span class="accent-word">mercado imobiliário</span>.`,
-    heroSub: 'Tráfego pago, branding e conteúdo para corretores de imóveis, imobiliárias, construtoras, incorporadoras e arquitetos venderem e alugarem mais, em todo o Brasil.',
+    heroSub: 'Tráfego pago, branding e conteúdo para corretores de imóveis, imobiliárias, construtoras, incorporadoras e arquitetos venderem e alugarem mais, em todo o Brasil. Sede em Brasília (DF), atendimento em todo o Brasil.',
 
     problemaHeadline: 'Seu negócio imobiliário<br>está <span class="accent-line">invisível</span><br>no digital?',
     problemaBody: `<p class="problema-body reveal reveal-delay-1">
@@ -47,7 +47,7 @@ export const pages = [
     heroH1: `Pare de dividir<br>
         lead com <span class="accent-word">outros corretores</span>.<br>
         Gere os <span class="accent-word">seus</span>.`,
-    heroSub: 'Tráfego pago, Instagram e marca pessoal para você, corretor autônomo, parar de depender de portal e indicação — e vender mais com leads que chegam só para você.',
+    heroSub: 'Tráfego pago, Instagram e marca pessoal para você, corretor autônomo, parar de depender de portal e indicação — e vender mais com leads que chegam só para você. Sede em Brasília (DF), atendimento em todo o Brasil.',
 
     problemaHeadline: 'Seu nome está<br><span class="accent-line">perdido</span><br>entre mil corretores?',
     problemaBody: `<p class="problema-body reveal reveal-delay-1">
@@ -75,7 +75,7 @@ export const pages = [
     heroH1: `Leads em escala<br>
         para <span class="accent-word">toda</span><br>
         a sua <span class="accent-word">equipe</span>.`,
-    heroSub: 'Tráfego pago, branding e conteúdo para sua imobiliária gerar um fluxo constante de leads qualificados, fortalecer a marca na sua região e dar munição para todo o time de corretores vender mais.',
+    heroSub: 'Tráfego pago, branding e conteúdo para sua imobiliária gerar um fluxo constante de leads qualificados, fortalecer a marca na sua região e dar munição para todo o time de corretores vender mais. Sede em Brasília (DF), atendimento em todo o Brasil.',
 
     problemaHeadline: 'Sua imobiliária<br>está <span class="accent-line">invisível</span><br>diante das maiores?',
     problemaBody: `<p class="problema-body reveal reveal-delay-1">
