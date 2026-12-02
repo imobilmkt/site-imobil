@@ -4,5 +4,6 @@ Disallow: /obrigado/
 Disallow: /diagnostico/
 Disallow: /diagnostico-recebido/
 Disallow: /obrigado-conteudo/
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 Sitemap: https://www.imobilmkt.com.br/sitemap.xml
