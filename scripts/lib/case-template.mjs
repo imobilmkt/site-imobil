@@ -13,7 +13,7 @@ import {
 } from './post-template.mjs';
 
 const WHATSAPP_HREF =
-  'https://wa.me/556195006618?text=Ol%C3%A1!%20Quero%20agendar%20uma%20reuni%C3%A3o%20para%20descobrir%20como%20atrair%20mais%20clientes%20com%20marketing%20digital%20imobili%C3%A1rio.';
+  'https://wa.me/556182765218?text=Ol%C3%A1!%20Quero%20agendar%20uma%20reuni%C3%A3o%20para%20descobrir%20como%20atrair%20mais%20clientes%20com%20marketing%20digital%20imobili%C3%A1rio.';
 
 const CHALLENGE_BY_SEGMENT = [
   {
